@@ -35,3 +35,7 @@ Personal photographs are from before my time at Georgia Tech. The SiliconJackets
 
 - [GitHub](https://github.com/Pranav-M-123)
 - [LinkedIn](https://www.linkedin.com/in/pranav-maturi-b11494286/)
+
+
+## November 30 showcase update
+The Discovery Project section now contains original build photos, actual IDE output, a proposed pin map, and a documented outcome. Open `index.html#discovery` to present. Upload index.html, style.css, script.js and the entire assets folder to the root of your existing GitHub Pages repository.
